@@ -222,11 +222,12 @@ nav a:hover{color:var(--pri)}
 <style>
 .story{padding:clamp(48px,6vw,90px) max(2vw,12px)}
 .scardx{max-width:1320px;margin:0 auto;background:var(--dk);color:#fff;border-radius:clamp(24px,3vw,40px);padding:clamp(26px,4vw,56px)}
-.scardx .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:start;margin-bottom:clamp(24px,3vw,40px)}
+.scardx .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
 .badge{display:inline-block;background:var(--yel);color:#22301f;font:600 12px Inter,sans-serif;padding:5px 12px;border-radius:8px;margin-bottom:14px}
 .scardx h2{color:#fff;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.03em}
 .scardx p{color:#c8d2c2}
 .scardx .btn{background:var(--yel);color:#22301f}
+.scardx .sfoot{display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap;margin-top:clamp(28px,3vw,44px);padding-top:clamp(24px,3vw,36px);border-top:1px solid rgba(255,255,255,.14);color:#c8d2c2;font-size:16px}
 .scardx .grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px}
 .scardx .grid img{width:100%;height:100%;min-height:300px;object-fit:cover;border-radius:22px;display:block}
 .tiles{display:grid;gap:12px}
@@ -238,7 +239,7 @@ nav a:hover{color:var(--pri)}
 </style>
 <section class="story" id="how" aria-labelledby="h-how">
  <div class="scardx">
-  <div class="top"><div><span class="badge">How it works</span><h2 id="h-how">Getting started is simple.</h2></div><div><p>Anyone can refer: participants, families, support coordinators, plan managers and health professionals. You don't need a doctor's referral to contact us, and our intake team will guide you through funding and next steps.</p><a class="btn" href="#refer">Start a referral →</a></div></div>
+  <div class="top"><div><span class="badge">How it works</span><h2 id="h-how">Getting started is simple.</h2></div><div><p>Anyone can refer: participants, families, support coordinators, plan managers and health professionals. You don't need a doctor's referral to contact us, and our intake team will guide you through funding and next steps.</p></div></div>
   <div class="grid"><img src="images/how.jpg" alt="Three children working together at a table" loading="lazy">
    <div class="tiles">
     <div><b>1</b><strong>Send a referral</strong><span>Online form or a quick call.</span></div>
@@ -247,6 +248,7 @@ nav a:hover{color:var(--pri)}
     <div><b>4</b><strong>Set goals and grow</strong><span>Regular reviews keep therapy moving.</span></div>
    </div>
   </div>
+  <div class="sfoot"><span>Ready when you are. It only takes a few minutes.</span><a class="btn" href="#refer">Start a referral →</a></div>
  </div>
 </section>
 
