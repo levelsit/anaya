@@ -1,4 +1,4 @@
 :HL["/anaya/_next/static/chunks/5053a1363cc556a9.css","style"]
 :HC["/",""]
 :HL["/anaya/_next/static/media/how it works-your-simple.ef9f0641.webp","image"]
-0:{"buildId":"gGueRXKS6P5vwH_b4zIBn","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"how-it-works","paramType":null,"paramKey":"how-it-works","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"Ff85pUv3saxZvXx3YRJTy","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"how-it-works","paramType":null,"paramKey":"how-it-works","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

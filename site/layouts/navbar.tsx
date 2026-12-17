@@ -350,8 +350,8 @@ export default function Navbar() {
         );
 
       const gridCols =
-        columns > 4
-          ? 4
+        columns > 3
+          ? 3
           : columns;
 
       const colMinPx = 200;
@@ -401,6 +401,7 @@ export default function Navbar() {
               }`}
             >
               {item.label}
+              <ChevronDown className={`w-4 h-4 transition-transform ${isOpen ? "rotate-180" : ""}`} aria-hidden="true" />
             </Link>
           ) : (
             <button
@@ -413,6 +414,7 @@ export default function Navbar() {
               }`}
             >
               {item.label}
+              <ChevronDown className={`w-4 h-4 transition-transform ${isOpen ? "rotate-180" : ""}`} aria-hidden="true" />
             </button>
           )}
 
