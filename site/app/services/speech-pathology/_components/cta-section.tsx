@@ -21,7 +21,7 @@ export default function CtaSection() {
     };
     return (
 
-        <section className="relative w-full overflow-visible xl:overflow-visible rounded-2xl xl:mx-8 2xl:mx-auto mt-4 xl:mt-6 2xl:mt-8">
+        <section className="relative w-full overflow-visible xl:overflow-visible rounded-2xl xl:mx-8 xl:w-auto 2xl:w-full 2xl:mx-auto mt-4 xl:mt-6 2xl:mt-8">
             {/* Vibrant Purple Base Background */}
             <div
                 className="absolute inset-0 w-full h-full rounded-2xl"

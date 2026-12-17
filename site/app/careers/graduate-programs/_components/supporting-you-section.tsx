@@ -31,7 +31,7 @@ export default function GraduateProgramsSupportingSection() {
     "bg-brand-dark-purple mt-4 text-white w-full h-12 rounded-full font-montserrat font-semibold hover:bg-opacity-90 transition-all duration-300 text-sm xl:text-base";
 
   return (
-    <section className="relative w-full overflow-visible xl:overflow-visible rounded-2xl xl:mx-8 2xl:mx-auto mt-4 xl:mt-6 2xl:mt-8">
+    <section className="relative w-full overflow-visible xl:overflow-visible rounded-2xl xl:mx-8 xl:w-auto 2xl:w-full 2xl:mx-auto mt-4 xl:mt-6 2xl:mt-8">
       <div
         className="absolute inset-0 w-full h-full rounded-2xl"
         style={{

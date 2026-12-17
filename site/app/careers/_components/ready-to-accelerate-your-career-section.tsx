@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 export default function ReadyToAccelerateYourCareerSection() {
 
   return (
-    <section className="relative bg-transparent w-full lg:h-[500px] overflow-hidden rounded-2xl md:mx-8 lg:mx-auto  mt-4 md:mt-6 lg:mt-8 p-4">
+    <section className="relative bg-transparent w-full lg:h-[500px] overflow-hidden rounded-2xl md:mx-8 md:w-auto lg:w-full lg:mx-auto  mt-4 md:mt-6 lg:mt-8 p-4">
       <div className="absolute inset-0 rounded-2xl overflow-hidden z-0">
         <Image
           src={SupportingYouBannerMobile}

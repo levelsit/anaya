@@ -13,7 +13,7 @@ const CAREERS_MAILTO = (() => {
 
 export default function CtaSection() {
     return (
-        <section className="relative w-full overflow-visible md:overflow-visible rounded-2xl md:mx-8 lg:mx-auto mt-4 md:mt-6 lg:mt-8">
+        <section className="relative w-full overflow-visible md:overflow-visible rounded-2xl md:mx-8 md:w-auto lg:w-full lg:mx-auto mt-4 md:mt-6 lg:mt-8">
             {/* Vibrant Purple Base Background */}
             <div
                 className="absolute inset-0 w-full h-full rounded-2xl"

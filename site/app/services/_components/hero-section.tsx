@@ -20,7 +20,7 @@ export default function HeroSection() {
     router.push("/refer-now");
   };
   return (
-    <section className="relative w-full h-[500px] xl:h-[450px] 2xl:h-[500px] overflow-hidden rounded-2xl xl:mx-8 2xl:mx-auto mt-4 xl:mt-6 2xl:mt-8">
+    <section className="relative w-full h-[500px] xl:h-[450px] 2xl:h-[500px] overflow-hidden rounded-2xl xl:mx-8 xl:w-auto 2xl:w-full 2xl:mx-auto mt-4 xl:mt-6 2xl:mt-8">
       <div className="absolute inset-0 w-full h-full rounded-2xl overflow-hidden z-0">
         {/* Mobile Image */}
         <div className="relative w-full h-full min-h-[500px] xl:min-h-[450px] 2xl:min-h-[500px] xl:hidden">

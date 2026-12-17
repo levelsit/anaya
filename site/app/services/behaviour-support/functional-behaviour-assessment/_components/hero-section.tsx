@@ -6,7 +6,7 @@ import FunctionalBehaviourAssessmentHeroBanner from "@/assets/images/services/bs
 export default function HeroSection() {
 
     return (
-        <section className="relative w-full h-[500px] md:h-[450px] lg:h-[500px] overflow-hidden rounded-2xl md:mx-8 lg:mx-auto mt-4 md:mt-6 lg:mt-8">
+        <section className="relative w-full h-[500px] md:h-[450px] lg:h-[500px] overflow-hidden rounded-2xl md:mx-8 md:w-auto lg:w-full lg:mx-auto mt-4 md:mt-6 lg:mt-8">
             <div className="absolute inset-0 w-full h-full rounded-2xl overflow-hidden z-0">
                 {/* Mobile Image */}
                 <div className="relative w-full h-full min-h-[500px] md:min-h-[450px] lg:min-h-[500px] md:hidden">
