@@ -103,10 +103,60 @@ nav a:hover{color:var(--pri)}
  <h1 id="h-hero">Expert therapy for more confident days</h1>
  <p>Occupational therapy, speech pathology, psychology, physiotherapy and more, brought together in one caring team for NDIS participants and private clients.</p>
  <div class="hacts"><a class="btn gold" href="#refer">Make a referral</a><a class="btn hol" href="/anaya/services/">Explore services</a></div>
- <div class="hphoto">
-  <img src="images/hero.jpg" alt="A therapist using emotion cards with a young girl during a session" fetchpriority="high">
+ <div class="hphoto hsl" id="heroSlider" role="region" aria-roledescription="carousel" aria-label="Photos of Anaya Therapy sessions">
+  <img class="on" src="images/hero.jpg" alt="A therapist using emotion cards with a young girl during a session" fetchpriority="high">
+  <button class="hsn prev" type="button" aria-label="Previous photo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="hsn next" type="button" aria-label="Next photo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="hsd" role="group" aria-label="Choose a photo"></div>
  </div>
 </section>
+<style>
+/* Hero photo slider: fixed, balanced height instead of filling the screen */
+.hero{min-height:0!important}
+.hero .hphoto.hsl{flex:none;width:100%;aspect-ratio:auto;height:clamp(300px,40vw,560px);min-height:0;margin-top:clamp(28px,4vw,48px)}
+.hsl>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;opacity:0;transition:opacity .9s ease,transform 6s ease;transform:scale(1.04)}
+.hsl>img.on{opacity:1;transform:scale(1)}
+.hsl::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(0deg,rgba(31,45,34,.38),rgba(31,45,34,0));pointer-events:none;z-index:1}
+.hsn{position:absolute;top:50%;translate:0 -50%;z-index:2;width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--dk);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -12px rgba(31,45,34,.5);transition:background .2s,transform .2s}
+.hsn:hover{background:#fff;transform:scale(1.06)}
+.hsn.prev{left:clamp(12px,2vw,24px)}.hsn.next{right:clamp(12px,2vw,24px)}
+.hsd{position:absolute;left:0;right:0;bottom:clamp(14px,2vw,22px);z-index:2;display:flex;justify-content:center;gap:8px}
+.hsd button{width:10px;height:10px;padding:0;border:0;border-radius:999px;background:rgba(255,255,255,.6);cursor:pointer;transition:width .3s,background .3s}
+.hsd button[aria-current=true]{width:30px;background:#fff}
+@media(max-width:700px){.hsn{width:42px;height:42px}.hero .hphoto.hsl{height:clamp(260px,70vw,380px)}}
+@media (prefers-reduced-motion:reduce){.hsl>img{transition:none;transform:none}}
+</style>
+<script>
+/* ---- Hero photos: add, remove or swap photos here (file in images/, plus a short description) ---- */
+const HERO_SLIDES=[
+ {src:'images/hero.jpg',alt:'A therapist using emotion cards with a young girl during a session'},
+ {src:'images/how.jpg',alt:'Three children working together at a table'},
+ {src:'images/svc-ep.jpg',alt:'An exercise physiologist guiding a client through an exercise'},
+ {src:'images/svc-tele.jpg',alt:'A therapist running a telehealth session'}
+];
+(()=>{
+ const box=document.getElementById('heroSlider');if(!box||!HERO_SLIDES.length)return;
+ const first=box.querySelector('img');first.src=HERO_SLIDES[0].src;first.alt=HERO_SLIDES[0].alt;
+ const imgs=[first];
+ HERO_SLIDES.slice(1).forEach(s=>{const i=document.createElement('img');i.src=s.src;i.alt=s.alt;i.loading='lazy';box.insertBefore(i,box.querySelector('.hsn'));imgs.push(i)});
+ const dots=box.querySelector('.hsd');
+ HERO_SLIDES.forEach((s,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Show photo '+(k+1));b.addEventListener('click',()=>{go(k);restart()});dots.appendChild(b)});
+ let cur=0,timer=null;
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ function go(n){cur=(n+imgs.length)%imgs.length;imgs.forEach((im,k)=>{im.classList.toggle('on',k===cur);im.setAttribute('aria-hidden',k===cur?'false':'true')});[...dots.children].forEach((d,k)=>d.setAttribute('aria-current',k===cur?'true':'false'))}
+ function start(){stop();if(!reduce.matches&&imgs.length>1)timer=setInterval(()=>go(cur+1),6000)}
+ function stop(){if(timer){clearInterval(timer);timer=null}}
+ function restart(){start()}
+ box.querySelector('.prev').addEventListener('click',()=>{go(cur-1);restart()});
+ box.querySelector('.next').addEventListener('click',()=>{go(cur+1);restart()});
+ box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',start);
+ box.addEventListener('focusin',stop);box.addEventListener('focusout',start);
+ box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(cur-1)}else if(e.key==='ArrowRight'){go(cur+1)}});
+ reduce.addEventListener?.('change',()=>reduce.matches?stop():start());
+ if(imgs.length<2){box.querySelectorAll('.hsn,.hsd').forEach(e=>e.remove())}
+ go(0);start();
+})();
+</script>
 
 
 
