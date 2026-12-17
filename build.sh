@@ -5,8 +5,10 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 cd "$ROOT/site"
 npm ci
+# BASE_PATH: the folder the site is served from. Default /anaya (GitHub Pages: levelsit.github.io/anaya/).
+# For a custom domain run: BASE_PATH= ./build.sh  (and change the homepage links from /anaya/... to /...).
 # No backend: data-driven lists (blogs, careers, program categories) build empty.
-API_INTERNAL_URL=http://127.0.0.1:9 NEXT_PUBLIC_API_URL=http://127.0.0.1:9 NEXT_TELEMETRY_DISABLED=1 npx next build
+NEXT_PUBLIC_BASE_PATH="${BASE_PATH-/anaya}" API_INTERNAL_URL=http://127.0.0.1:9 NEXT_PUBLIC_API_URL=http://127.0.0.1:9 NEXT_TELEMETRY_DISABLED=1 npx next build
 cd "$ROOT"
 cp index.html /tmp/anaya-home.html
 rm -rf _next _not-found 404 blogs careers contact-us faqs how-it-works privacy-policy programs refer-now services

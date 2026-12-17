@@ -20,7 +20,7 @@ This builds `site/` and copies the output to the repo root, leaving the homepage
 
 ## Hosting
 
-The site uses root-relative links (`/services/...`), so host it at the root of a domain (e.g. anayatherapy.com.au, Netlify, Vercel, or GitHub Pages with a custom domain). `.nojekyll` is included so GitHub Pages serves the `_next/` folder.
+Live preview: https://levelsit.github.io/anaya/ (GitHub Pages, from `main`). Pages are built for the `/anaya/` path. When moving to a custom domain, run `BASE_PATH= ./build.sh` and change the homepage links from `/anaya/...` to `/...`. `.nojekyll` is included so GitHub Pages serves the `_next/` folder.
 
 ## Still to do before launch
 
