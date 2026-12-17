@@ -1,0 +1,16 @@
+# robots.txt for Anaya Therapy
+# https://anayatherapy.com.au/robots.txt
+
+User-agent: *
+Allow: /
+
+# Disallow admin/internal paths
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_next/
+Disallow: /forms/success
+Disallow: /refer-now/success
+Disallow: /programs/registration-success
+
+# Sitemap
+Sitemap: https://anayatherapy.com.au/sitemap.xml

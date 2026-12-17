@@ -1,0 +1,4 @@
+:HL["/_next/static/chunks/b4d6ffd6fc6f34a4.css","style"]
+:HC["/",""]
+:HL["/_next/static/media/kid-playing-bricks.a427e08c.webp","image"]
+0:{"buildId":"b9Nv1pW69mgH0K-N2sDyo","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"services","paramType":null,"paramKey":"services","hasRuntimePrefetch":false,"slots":{"children":{"name":"physiotherapy","paramType":null,"paramKey":"physiotherapy","hasRuntimePrefetch":false,"slots":{"children":{"name":"falls-prevention","paramType":null,"paramKey":"falls-prevention","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

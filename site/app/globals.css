@@ -1,0 +1,419 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-purple-50: #F3F6F1;
+  --color-purple-100: #E3EADF;
+  --color-purple-200: #C9D5C1;
+  --color-purple-300: #A7B999;
+  --color-purple-400: #7F9771;
+  --color-purple-500: #5F7552;
+  --color-purple-600: #4E6243;
+  --color-purple-700: #3F5036;
+  --color-purple-800: #31402B;
+  --color-purple-900: #263628;
+  --color-purple-950: #1F2D22;
+  --color-violet-50: #F3F6F1;
+  --color-violet-100: #E3EADF;
+  --color-violet-200: #C9D5C1;
+  --color-violet-300: #A7B999;
+  --color-violet-400: #7F9771;
+  --color-violet-500: #5F7552;
+  --color-violet-600: #4E6243;
+  --color-violet-700: #3F5036;
+  --color-violet-800: #31402B;
+  --color-violet-900: #263628;
+  --color-violet-950: #1F2D22;
+  --color-fuchsia-50: #F3F6F1;
+  --color-fuchsia-100: #E3EADF;
+  --color-fuchsia-200: #C9D5C1;
+  --color-fuchsia-300: #A7B999;
+  --color-fuchsia-400: #7F9771;
+  --color-fuchsia-500: #5F7552;
+  --color-fuchsia-600: #4E6243;
+  --color-fuchsia-700: #3F5036;
+  --color-fuchsia-800: #31402B;
+  --color-fuchsia-900: #263628;
+  --color-fuchsia-950: #1F2D22;
+  --color-indigo-50: #F3F6F1;
+  --color-indigo-100: #E3EADF;
+  --color-indigo-200: #C9D5C1;
+  --color-indigo-300: #A7B999;
+  --color-indigo-400: #7F9771;
+  --color-indigo-500: #5F7552;
+  --color-indigo-600: #4E6243;
+  --color-indigo-700: #3F5036;
+  --color-indigo-800: #31402B;
+  --color-indigo-900: #263628;
+  --color-indigo-950: #1F2D22;
+  --color-yellow-50: #FBF6EC;
+  --color-yellow-100: #F6EBD3;
+  --color-yellow-200: #EED59E;
+  --color-yellow-300: #E6C27A;
+  --color-yellow-400: #E6C27A;
+  --color-yellow-500: #D3B886;
+  --color-yellow-600: #A8823F;
+  --color-yellow-700: #8A6A32;
+  --color-yellow-800: #6E5528;
+  --color-yellow-900: #57431F;
+  --color-yellow-950: #3A2D15;
+  --color-amber-50: #FBF6EC;
+  --color-amber-100: #F6EBD3;
+  --color-amber-200: #EED59E;
+  --color-amber-300: #E6C27A;
+  --color-amber-400: #E6C27A;
+  --color-amber-500: #D3B886;
+  --color-amber-600: #A8823F;
+  --color-amber-700: #8A6A32;
+  --color-amber-800: #6E5528;
+  --color-amber-900: #57431F;
+  --color-amber-950: #3A2D15;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Poppins", sans-serif;
+  
+  /* Font Families */
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-rethink-sans: "Rethink Sans", sans-serif;
+
+  /* Primary Colors (Purple) */
+  --color-primary-50: #F3F6F1;
+  --color-primary-100: #E3EADF;
+  --color-primary-200: #C9D5C1;
+  --color-primary-300: #A7B999;
+  --color-primary-400: #7F9771;
+  --color-primary-500: #5F7552;
+  --color-primary-600: #4E6243;
+  --color-primary-700: #3F5036;
+  --color-primary-800: #31402B;
+  --color-primary-900: #1F2D22;
+
+  /* Secondary Colors (Light Purple) */
+  --color-secondary-50: #F3F6F1;
+  --color-secondary-100: #EEF6FA;
+  --color-secondary-200: #DCEEF7;
+  --color-secondary-300: #DCEEF7;
+  --color-secondary-400: #B9DCEC;
+  --color-secondary-500: #8FC3DE;
+  --color-secondary-600: #4FA3CF;
+  --color-secondary-700: #2F7FA8;
+  --color-secondary-800: #25668A;
+  --color-secondary-900: #1D506C;
+
+  /* Accent Colors (Yellow) */
+  --color-accent-50: #fffbeb;
+  --color-accent-100: #fef3c7;
+  --color-accent-200: #fde68a;
+  --color-accent-300: #fcd34d;
+  --color-accent-400: #E6C27A;
+  --color-accent-500: #fbbf24;
+  --color-accent-600: #f59e0b;
+  --color-accent-700: #d97706;
+  --color-accent-800: #b45309;
+  --color-accent-900: #92400e;
+
+  /* Brand Colors */
+  --color-brand-dark-purple: #1F2D22;
+  --color-brand-yellow: #E6C27A;
+  --color-brand-light-purple: #5F7552;
+  --color-brand-lighter-purple: #7D8679;
+  
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+}
+
+body {
+  background: #ffffff;
+  font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
+}
+
+html {
+  background: #ffffff;
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+
+  }
+  body {
+    @apply bg-background text-foreground;
+
+  }
+
+}
+
+@layer utilities {
+  .font-rethink-sans {
+    font-family: var(--font-rethink-sans), sans-serif;
+  }
+
+  .hide-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;  /* Chrome, Safari and Opera */
+  }
+}
+
+/* Marquee Animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.marquee:hover {
+  animation-play-state: paused;
+}
+
+/* HubSpot email form (footer) – match initial inline design */
+#hubspot-email-form form.hs-form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+#hubspot-email-form .hs-form-field {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+#hubspot-email-form .hs-form-field > label {
+  display: none;
+}
+#hubspot-email-form .hs-form-field .input input,
+#hubspot-email-form .hs-form-field input[type="email"] {
+  width: 100%;
+  padding-left: 3rem;
+  padding-right: 8rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  background: rgb(31 41 55 / 0.5);
+  border: 1px solid rgb(55 65 81);
+  border-radius: 9999px;
+  color: white;
+}
+#hubspot-email-form .hs-form-field .input input::placeholder,
+#hubspot-email-form .hs-form-field input[type="email"]::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+#hubspot-email-form .hs_submit,
+#hubspot-email-form .hs-submit {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+}
+#hubspot-email-form .hs_submit .hs-button,
+#hubspot-email-form .hs-submit .hs-button,
+#hubspot-email-form input.hs-button {
+  cursor: pointer;
+  font-weight: 600;
+  background: var(--color-brand-light-purple, #5F7552);
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  border: 0;
+  transition: opacity 0.3s;
+}
+#hubspot-email-form .hs_submit .hs-button:hover,
+#hubspot-email-form .hs-submit .hs-button:hover,
+#hubspot-email-form input.hs-button:hover {
+  opacity: 0.9;
+}
+
+/* Accessibilik: brand color for the open panel / controls (package uses var(--primary-color) in many places) */
+#accessibilik {
+  --primary-color: #4E6243;
+}
+
+/* Custom launcher (after init): circle, smaller, custom SVG */
+#accessibilik a[role="button"][title="Open Accessibility Menu"] {
+  border-radius: 50%;
+  overflow: hidden;
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
+}
+
+#accessibilik a[role="button"][title="Open Accessibility Menu"]::after {
+  border-radius: 50%;
+}
+
+/* Package has no icon prop — hide bundled SVG and use /accessibility-launcher-icon.svg */
+#accessibilik a[role="button"][title="Open Accessibility Menu"] > svg {
+  display: none;
+}
+#accessibilik a[role="button"][title="Open Accessibility Menu"]::before {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 50%;
+  background: center / contain no-repeat url("/accessibility-launcher-icon.svg");
+  z-index: 1;
+  position: relative;
+}
+
+/*
+ * Loading: launcher is outside #accessibilik — mirror custom icon + circle here.
+ * Bundled CSS spins the whole <a> when showSpinner is set, so our ::before rotates with it.
+ */
+a[role="button"][title="Open Accessibility Menu"][class*="showSpinner"],
+a[role="button"][class*="AccessibilityIcon"][class*="showSpinner"] {
+  --primary-color: #5F7552;
+  border-radius: 50%;
+  overflow: hidden;
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
+}
+
+a[role="button"][title="Open Accessibility Menu"][class*="showSpinner"]::after,
+a[role="button"][class*="AccessibilityIcon"][class*="showSpinner"]::after {
+  border-radius: 50%;
+}
+
+a[role="button"][title="Open Accessibility Menu"][class*="showSpinner"] > svg,
+a[role="button"][class*="AccessibilityIcon"][class*="showSpinner"] > svg {
+  display: none;
+}
+
+a[role="button"][title="Open Accessibility Menu"][class*="showSpinner"]::before,
+a[role="button"][class*="AccessibilityIcon"][class*="showSpinner"]::before {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 50%;
+  background: center / contain no-repeat url("/accessibility-launcher-icon.svg");
+  z-index: 1;
+  position: relative;
+}

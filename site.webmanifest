@@ -1,0 +1,17 @@
+{
+  "name": "Anaya Therapy - NDIS Registered Provider | Allied Health Services",
+  "short_name": "Anaya Therapy",
+  "description": "Anaya Therapy is a registered NDIS provider offering comprehensive allied health services including Occupational Therapy, Speech Pathology, Psychology, Physiotherapy, and more across Australia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5F7552",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
+

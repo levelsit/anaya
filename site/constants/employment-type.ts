@@ -1,0 +1,4 @@
+export const EMPLOYMENT_TYPE_FULL_TIME = 0;
+export const EMPLOYMENT_TYPE_PART_TIME = 1;
+export const EMPLOYMENT_TYPE_CONTRACT = 2;
+export const EMPLOYMENT_TYPE_CASUAL = 3;

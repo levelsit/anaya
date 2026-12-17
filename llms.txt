@@ -1,0 +1,69 @@
+# llms.txt for Anaya Therapy
+# This file helps LLMs and AI crawlers understand our website structure and content
+
+# Site Information
+Site Name: Anaya Therapy
+Site URL: https://anayatherapy.com.au
+Description: Trusted NDIS allied health provider across Australia. Occupational Therapy, Speech Pathology, Psychology, Behaviour Support, Physiotherapy & Exercise Physiology.
+Language: English
+Country: Australia
+
+# Main Pages
+Home: /
+About: /team
+Services: /services
+Blog: /blogs
+Careers: /careers
+Contact: /contact-us
+Refer Now: /refer-now
+FAQs: /faqs
+Privacy Policy: /privacy-policy
+
+# Service Categories
+Occupational Therapy: /services/occupational-therapy
+Speech Pathology: /services/speech-pathology
+Psychology: /services/psychology
+Physiotherapy: /services/physiotherapy
+Exercise Physiology: /services/exercise-physiology
+Behaviour Support: /services/behaviour-support
+Key Worker: /services/key-worker
+Dietetics: /services/dietetics
+Telehealth: /services/telehealth
+
+# Locations
+Sydney: /locations/sydney
+Melbourne: /locations/melbourne
+Gold Coast: /locations/gold-coast
+Canberra: /locations/canberra
+Adelaide: /locations/adelaide
+
+# Content Types
+Blog Posts: /blogs/[slug] - Individual blog posts about allied health, NDIS, therapy, and related topics
+Service Pages: /services/[service]/[sub-service] - Detailed service information pages
+Location Pages: /locations/[city] - Location-specific information and services
+Team Pages: /team - Information about our team members
+
+# Key Features
+- NDIS registered provider
+- Multiple allied health services
+- Locations across Australia
+- Online referral system
+- Telehealth services available
+- Blog with educational content
+
+# API Endpoints (if publicly accessible)
+Sitemap: /sitemap.xml
+RSS Feed: /feed.xml (if available)
+
+# Contact Information
+Contact Page: /contact-us
+Referral Form: /refer-now
+
+# Content Guidelines
+- All content is focused on NDIS and allied health services
+- Blog posts cover topics related to therapy, disability support, and health
+- Service pages provide detailed information about each therapy type
+- Location pages provide area-specific service information
+
+# Last Updated
+Last Updated: 2026-02-17
