@@ -16,6 +16,13 @@ export default function Navbar() {
   >({});
 
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onS = () => setScrolled(window.scrollY > 20);
+    onS();
+    window.addEventListener("scroll", onS, { passive: true });
+    return () => window.removeEventListener("scroll", onS);
+  }, []);
 
   const [navbarConfig, setNavbarConfig] = useState<NavItem[]>([]);
 
@@ -394,8 +401,6 @@ export default function Navbar() {
               }`}
             >
               {item.label}
-
-              <ChevronDown className="w-4 h-4" />
             </Link>
           ) : (
             <button
@@ -408,8 +413,6 @@ export default function Navbar() {
               }`}
             >
               {item.label}
-
-              <ChevronDown className="w-4 h-4" />
             </button>
           )}
 
@@ -492,8 +495,7 @@ export default function Navbar() {
    */
 
   return (
-    <nav className="w-full sticky top-0 z-50 border-0">
-
+    <>
       {/* Top Bar (same as homepage) */}
       <div className="hidden min-[901px]:block w-full">
         <div
@@ -519,8 +521,10 @@ export default function Navbar() {
         </div>
       </div>
 
+    <nav className={`w-full sticky top-0 z-50 border-0 transition-shadow ${scrolled ? "shadow-[0_6px_24px_-16px_rgba(30,45,34,0.35)]" : ""}`}>
+
       {/* Main Navigation Bar (same layout as homepage) */}
-      <div className="bg-white/80 backdrop-blur-md border-0">
+      <div className={`border-0 transition-colors ${scrolled ? "bg-white/70 backdrop-blur-[14px]" : "bg-white"}`}>
         <div className="max-w-[1360px] mx-auto" style={{ paddingInline: "max(2vw, 12px)" }}>
           <div className="flex items-center gap-5" style={{ padding: "14px clamp(8px, 2vw, 28px)" }}>
 
@@ -557,7 +561,7 @@ export default function Navbar() {
               className="min-[901px]:hidden ml-auto w-12 h-12 flex items-center justify-center text-[#1F2D22]"
               aria-label="Toggle mobile menu"
             >
-              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isMobileMenuOpen ? <X className="w-7 h-7" strokeWidth={2.6} /> : (<span className="relative block w-[30px] h-[20px]"><span className="absolute left-0 right-0 top-0 h-[3px] rounded bg-current" /><span className="absolute left-0 right-0 top-[8.5px] h-[3px] rounded bg-current" /><span className="absolute left-0 right-0 bottom-0 h-[3px] rounded bg-current" /></span>)}
             </button>
           </div>
         </div>
@@ -601,5 +605,6 @@ export default function Navbar() {
         </div>
       )}
     </nav>
+    </>
   );
 }
