@@ -112,8 +112,15 @@ nav a:hover{color:var(--pri)}
 </section>
 <style>
 /* Hero photo slider: fixed, balanced height instead of filling the screen */
-.hero{min-height:0!important}
-.hero .hphoto.hsl{flex:none;width:100%;aspect-ratio:auto;height:clamp(300px,40vw,560px);min-height:0;margin-top:clamp(28px,4vw,48px)}
+@media(min-width:701px){
+.hero{height:calc(100svh - 126px)!important;min-height:520px!important;max-height:900px;padding-bottom:clamp(14px,2.5vh,28px)!important}
+.hero h1{font-size:clamp(30px,min(3.6vw,6vh),52px)!important;margin-bottom:.25em!important}
+.hero>p{font-size:clamp(15px,2vh,17px)!important;max-width:64ch}
+.hero .hacts{margin-top:clamp(14px,2.4vh,24px)!important}
+.hero .hacts .btn{min-height:44px;padding:9px 24px;font-size:15px}
+.hero .hphoto.hsl{flex:1 1 auto;width:100%;aspect-ratio:auto;height:auto;min-height:220px;margin-top:clamp(18px,3vh,36px)}
+}
+@media(max-width:700px){.hero{min-height:0!important}.hero .hphoto.hsl{flex:none;width:100%;aspect-ratio:auto;min-height:0;margin-top:24px}}
 .hsl>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;opacity:0;transition:opacity .9s ease,transform 6s ease;transform:scale(1.04)}
 .hsl>img.on{opacity:1;transform:scale(1)}
 .hsl::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(0deg,rgba(31,45,34,.38),rgba(31,45,34,0));pointer-events:none;z-index:1}
