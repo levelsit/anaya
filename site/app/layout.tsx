@@ -22,7 +22,6 @@ import Navbar from "@/layouts/navbar";
 import Footer from "@/layouts/footer";
 import { Providers } from "./providers";
 import { Toaster } from "sonner";
-import Accessibilik from "accessibility-react-widget/next";
 
 const montserrat = { variable: "" };
 const poppins = { variable: "" };
@@ -142,7 +141,6 @@ export default function RootLayout({
             {children}
           </Providers>
 
-        <Accessibilik />
         <Footer />
 
         <Toaster
