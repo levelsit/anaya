@@ -382,7 +382,7 @@ export default function Navbar() {
               href={
                 item.href || "#"
               }
-              className={`cursor-pointer text-sm hover:text-brand-light-purple transition-colors flex items-center gap-1 ${
+              className={`cursor-pointer whitespace-nowrap text-sm px-[clamp(2px,calc(2.8vw-24px),16px)] py-2.5 hover:text-brand-light-purple transition-colors flex items-center gap-1 ${
                 isActive(
                   item.href
                 ) ||
@@ -399,7 +399,7 @@ export default function Navbar() {
             </Link>
           ) : (
             <button
-              className={`cursor-pointer text-sm hover:text-brand-light-purple transition-colors flex items-center gap-1 ${
+              className={`cursor-pointer whitespace-nowrap text-sm px-[clamp(2px,calc(2.8vw-24px),16px)] py-2.5 hover:text-brand-light-purple transition-colors flex items-center gap-1 ${
                 isChildActive(
                   item.children
                 )
@@ -472,7 +472,7 @@ export default function Navbar() {
       <a
         key={item.label}
         href={withBase(item.href) || "#"}
-        className={`text-sm px-4 hover:text-brand-light-purple transition-colors ${
+        className={`text-sm whitespace-nowrap px-[clamp(2px,calc(2.8vw-24px),16px)] py-2.5 hover:text-brand-light-purple transition-colors ${
           isActive(
             item.href
           )
@@ -494,86 +494,71 @@ export default function Navbar() {
   return (
     <nav className="w-full sticky top-0 z-50 border-0">
 
-      {/* Phone Bar */}
-      <div className="bg-brand-dark-purple backdrop-blur-md text-white py-1 border-0">
-        <div className="container mx-auto px-4 flex justify-center">
-          <div className="flex items-center gap-2">
-            <Image
-              src={
-                PhoneCallIcon
-              }
-              alt="Phone Call Icon"
-              width={16}
-              height={16}
-            />
-
-            <span className="text-sm">
-              1300 555 000
-            </span>
+      {/* Top Bar (same as homepage) */}
+      <div className="hidden min-[901px]:block w-full">
+        <div
+          className="bg-[#1F2D22] text-white text-sm rounded-b-[24px] flex justify-between items-center gap-4 flex-wrap font-inter"
+          style={{ padding: "10px calc(max(0px, (100% - 1360px) / 2) + max(2vw, 12px) + clamp(8px, 2vw, 28px))" }}
+        >
+          <a href="tel:1300555000" className="inline-flex items-center gap-2 text-white no-underline">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            1300 555 000
+          </a>
+          <div className="flex items-center gap-1.5">
+            Follow us:
+            {[
+              { label: "Facebook", icon: <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg> },
+              { label: "Instagram", icon: <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg> },
+              { label: "LinkedIn", icon: <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v2c.6-1.1 2-2.2 4-2.2 4 0 4 2.6 4 6V21h-4v-5.5c0-1.6 0-3.3-2-3.3s-2 1.5-2 3.2V21h-4z"/></svg> },
+            ].map((s) => (
+              <a key={s.label} href={withBase("/contact-us/")} aria-label={s.label} className="w-[26px] h-[26px] rounded-full bg-[#E6C27A] text-[#22301f] inline-flex items-center justify-center">
+                {s.icon}
+              </a>
+            ))}
           </div>
         </div>
       </div>
 
-      {/* Main Navigation Bar */}
-      <div className="bg-white/30 backdrop-blur-md border-0">
-        <div className="px-4">
-          <div className="flex items-center justify-between h-14">
+      {/* Main Navigation Bar (same layout as homepage) */}
+      <div className="bg-white/80 backdrop-blur-md border-0">
+        <div className="max-w-[1360px] mx-auto" style={{ paddingInline: "max(2vw, 12px)" }}>
+          <div className="flex items-center gap-5" style={{ padding: "14px clamp(8px, 2vw, 28px)" }}>
 
             {/* Logo */}
             <a
               href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/`}
-              className="flex items-center transition-opacity"
+              className="block flex-none w-[min(190px,52vw)] min-[901px]:w-[170px]"
+              aria-label="Anaya Therapy home"
             >
               <Image
-                src={
-                  AlliedBlackLogo
-                }
+                src={AlliedBlackLogo}
                 alt="Anaya Therapy Logo"
-                height={10}
-                width={100}
-                className="h-auto w-auto"
+                className="block w-full h-auto"
                 priority
               />
             </a>
 
             {/* Desktop Navigation */}
-            <div className="hidden xl:flex font-poppins items-center gap-8">
-              {navbarConfig.map(
-                (item) =>
-                  renderNavItem(
-                    item
-                  )
-              )}
+            <div className="hidden min-[901px]:flex flex-1 justify-center items-center font-poppins" style={{ gap: "clamp(2px, calc(5.6vw - 48px), 32px)" }}>
+              {navbarConfig.map((item) => renderNavItem(item))}
             </div>
 
-            {/* Right Side Actions */}
-            <div className="flex items-center gap-4">
+            {/* Refer Now Button */}
+            <button
+              onClick={onClickReferNow}
+              className="hidden min-[901px]:inline-flex flex-none items-center justify-center min-h-12 px-[26px] py-2.5 rounded-full bg-[#5F7552] hover:bg-[#4E6243] text-white font-inter font-semibold text-[17px] transition-colors cursor-pointer"
+            >
+              Refer Now
+            </button>
 
-              {/* Refer Now Button */}
-              <button
-                onClick={
-                  onClickReferNow
-                }
-                className="hidden xl:block bg-primary-600 text-white px-6 py-2 font-thin rounded-full hover:bg-primary-600 transition-colors cursor-pointer"
-              >
-                Refer Now
-              </button>
-
-              {/* Mobile Menu Button */}
-              <button
-                onClick={
-                  toggleMobileMenu
-                }
-                className="xl:hidden w-10 h-10 flex items-center justify-center text-[#31402B]"
-                aria-label="Toggle mobile menu"
-              >
-                {isMobileMenuOpen ? (
-                  <X className="w-6 h-6" />
-                ) : (
-                  <Menu className="w-6 h-6" />
-                )}
-              </button>
-            </div>
+            {/* Mobile Menu Button */}
+            <button
+              onClick={toggleMobileMenu}
+              className="min-[901px]:hidden ml-auto w-12 h-12 flex items-center justify-center text-[#1F2D22]"
+              aria-label="Toggle mobile menu"
+            >
+              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
           </div>
         </div>
       </div>
@@ -581,7 +566,7 @@ export default function Navbar() {
       {/* Mobile Overlay */}
       {isMobileMenuOpen && (
         <div
-          className="fixed top-[84px] left-0 right-0 bottom-0 bg-black/50 z-[45] xl:hidden"
+          className="fixed top-[76px] left-0 right-0 bottom-0 bg-black/50 z-[45] min-[901px]:hidden"
           onClick={
             toggleMobileMenu
           }
@@ -590,7 +575,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="xl:hidden bg-white border-t border-gray-200/30 relative z-[60]">
+        <div className="min-[901px]:hidden bg-white border-t border-gray-200/30 relative z-[60]">
           <div className="container px-4 py-4">
             <div className="flex flex-col font-poppins">
               {navbarConfig.map(

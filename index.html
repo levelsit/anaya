@@ -41,8 +41,8 @@ header{position:sticky;top:0;z-index:30;background:var(--bg);transition:backgrou
 header.scrolled{background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px -16px rgba(30,45,34,.35)}
 .nbar{display:flex;align-items:center;gap:20px;padding:14px clamp(8px,2vw,28px)}
 .logo{width:170px;flex:none;display:block}.logo svg{display:block;width:100%;height:auto}
-nav{display:flex;flex:1;justify-content:center;gap:clamp(4px,2.2vw,32px)}
-nav a{text-decoration:none;font:400 14px/20px Poppins,sans-serif;padding:10px clamp(4px,1.1vw,16px);color:var(--ink);position:relative}
+nav{display:flex;flex:1;justify-content:center;gap:clamp(2px,calc(5.6vw - 48px),32px)}
+nav a{text-decoration:none;white-space:nowrap;font:400 14px/20px Poppins,sans-serif;padding:10px clamp(2px,calc(2.8vw - 24px),16px);color:var(--ink);position:relative}
 nav a[aria-current=page]{color:var(--pri);font-weight:600}
 nav a:hover{color:var(--pri)}
 .callnow{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}

@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@fontsource/inter": "^5.3.2",
     "@fontsource/montserrat": "^5.3.1",
     "@fontsource/poppins": "^5.3.1",
     "@fontsource/rethink-sans": "^5.3.1",
