@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
 2:I[47257,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/c439f4377fd1576d.js"],"ClientPageRoot"]
-3:I[27367,["/_next/static/chunks/a9a20b8260579a26.js","/_next/static/chunks/e0a1ca2dd8a8b40c.js","/_next/static/chunks/35dcfb40c5b31871.js","/_next/static/chunks/915ec72e590b8574.js","/_next/static/chunks/ff7592e0acd80ba2.js","/_next/static/chunks/fe2604eb2e6ec15a.js","/_next/static/chunks/1d17b8b449bfb14d.js","/_next/static/chunks/43c63395ae95bfa1.js"],"default"]
+3:I[27367,["/_next/static/chunks/a9a20b8260579a26.js","/_next/static/chunks/e0a1ca2dd8a8b40c.js","/_next/static/chunks/35dcfb40c5b31871.js","/_next/static/chunks/ce1cabb85486899a.js","/_next/static/chunks/ff7592e0acd80ba2.js","/_next/static/chunks/fe2604eb2e6ec15a.js","/_next/static/chunks/1d17b8b449bfb14d.js","/_next/static/chunks/43c63395ae95bfa1.js"],"default"]
 6:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/c439f4377fd1576d.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"buildId":"b9Nv1pW69mgH0K-N2sDyo","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/fe2604eb2e6ec15a.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1d17b8b449bfb14d.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/43c63395ae95bfa1.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"JlH7Z30omF79u6vDrn-Wk","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/fe2604eb2e6ec15a.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1d17b8b449bfb14d.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/43c63395ae95bfa1.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
 4:{}
 5:{}
 8:null

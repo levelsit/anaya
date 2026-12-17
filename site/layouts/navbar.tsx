@@ -528,7 +528,7 @@ export default function Navbar() {
 
             {/* Logo */}
             <a
-              href="/"
+              href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/`}
               className="flex items-center transition-opacity"
             >
               <Image

@@ -23,7 +23,7 @@ export default function NotFound() {
         
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-          <a href="/">
+          <a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/`}>
             <Button className="bg-brand-dark-purple text-white px-8 py-6 md:px-10 rounded-full font-montserrat font-semibold hover:bg-opacity-90 transition-all duration-300 text-sm md:text-base flex items-center gap-2">
               <Home className="w-5 h-5" />
               Go Back Home

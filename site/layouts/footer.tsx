@@ -68,7 +68,7 @@ export default function Footer() {
                     <div className="xl:col-span-2 space-y-2">
 
                         <div className="space-y-2">
-                            <a href="/" className="inline-block">
+                            <a href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/`} className="inline-block">
                                 <Image
                                     src={AlliedWhiteLogo}
                                     alt="Anaya Therapy Logo"
@@ -113,7 +113,7 @@ export default function Footer() {
                                 {pages.map((page)=>(
                                     <li key={page.label}>
                                         <a
-                                            href={page.href}
+                                            href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${page.href}${page.href === "/" ? "" : "/"}`}
                                             className="text-sm text-white/80 hover:text-white transition-colors font-poppins font-thin whitespace-nowrap"
                                         >
                                             {page.label}
