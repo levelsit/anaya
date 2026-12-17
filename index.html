@@ -294,8 +294,9 @@ details p{padding:0 32px 28px;margin:0;color:var(--soft);font-size:17px;max-widt
 .ban{padding:clamp(48px,6vw,90px) max(2vw,12px)}
 .bcard{max-width:1320px;margin:0 auto;border-radius:clamp(24px,3vw,40px);overflow:hidden;position:relative;min-height:420px;display:flex;align-items:flex-end}
 .bcard>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 30%}
-.bcard::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(31,45,34,.92),rgba(31,45,34,.55) 50%,rgba(31,45,34,0) 80%)}
-.btext{position:relative;padding:clamp(28px,5vw,64px);max-width:640px}
+.bcard::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(31,45,34,.94),rgba(31,45,34,.72) 42%,rgba(31,45,34,0) 72%)}
+@media(max-width:700px){.bcard::before{background:linear-gradient(0deg,rgba(31,45,34,.95) 30%,rgba(31,45,34,.55) 70%,rgba(31,45,34,.2))}}
+.btext{position:relative;z-index:2;padding:clamp(28px,5vw,64px);max-width:640px}
 .btext h2{color:#fff;font-size:clamp(34px,4.4vw,58px);letter-spacing:-.03em}.btext h2 span{color:var(--yel)}
 .btext p{color:#e2eadc;font-size:17px}
 .btext .acts{display:flex;gap:12px;flex-wrap:wrap}
@@ -303,7 +304,7 @@ details p{padding:0 32px 28px;margin:0;color:var(--soft);font-size:17px;max-widt
 .btext .btn.ol{background:transparent;border:1.5px solid rgba(255,255,255,.7)}
 </style>
 <section class="ban" aria-labelledby="h-ban">
- <div class="bcard"><img src="images/banner.jpg" alt="A happy girl jumping on a trampoline" loading="lazy">
+ <div class="bcard"><img src="images/banner-therapy.jpg" alt="A therapist supporting a young woman with her posture" loading="lazy">
   <div class="btext"><h2 id="h-ban">Supporting <span>You</span>, Everyday</h2><p>Join the thousands of people already experiencing the benefits of evidence-based therapy and supportive care.</p><div class="acts"><a class="btn gold" href="#refer">Find the Right Therapist for You</a></div></div>
  </div>
 </section>
