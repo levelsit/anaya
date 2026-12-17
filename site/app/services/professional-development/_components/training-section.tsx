@@ -1,3 +1,4 @@
+import { withBase } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -278,7 +279,7 @@ export default function TrainingSection() {
 
                 {/* Learn More */}
                 <a
-                  href={training.learnMoreLink}
+                  href={withBase(training.learnMoreLink)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="

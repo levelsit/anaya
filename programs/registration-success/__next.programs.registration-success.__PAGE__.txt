@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
 2:I[47257,["/anaya/_next/static/chunks/ff1a16fafef87110.js","/anaya/_next/static/chunks/c439f4377fd1576d.js"],"ClientPageRoot"]
-3:I[27367,["/anaya/_next/static/chunks/e2601b9599a6526c.js","/anaya/_next/static/chunks/49f81902bb02606b.js","/anaya/_next/static/chunks/35dcfb40c5b31871.js","/anaya/_next/static/chunks/d2f076a73c2a02b8.js","/anaya/_next/static/chunks/ff7592e0acd80ba2.js","/anaya/_next/static/chunks/eed46f9b56c57554.js","/anaya/_next/static/chunks/1d17b8b449bfb14d.js","/anaya/_next/static/chunks/43c63395ae95bfa1.js"],"default"]
+3:I[27367,["/anaya/_next/static/chunks/e2601b9599a6526c.js","/anaya/_next/static/chunks/b8a50ea090869b0c.js","/anaya/_next/static/chunks/49f81902bb02606b.js","/anaya/_next/static/chunks/f49abf96b29cd998.js","/anaya/_next/static/chunks/35dcfb40c5b31871.js","/anaya/_next/static/chunks/ff7592e0acd80ba2.js","/anaya/_next/static/chunks/eed46f9b56c57554.js","/anaya/_next/static/chunks/43c63395ae95bfa1.js"],"default"]
 6:I[97367,["/anaya/_next/static/chunks/ff1a16fafef87110.js","/anaya/_next/static/chunks/c439f4377fd1576d.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"buildId":"utE4tX8mqXiNkkWU9NJww","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/anaya/_next/static/chunks/eed46f9b56c57554.js","async":true}],["$","script","script-1",{"src":"/anaya/_next/static/chunks/1d17b8b449bfb14d.js","async":true}],["$","script","script-2",{"src":"/anaya/_next/static/chunks/43c63395ae95bfa1.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"zOpF49hKePjyiZlHLYwu4","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/anaya/_next/static/chunks/eed46f9b56c57554.js","async":true}],["$","script","script-1",{"src":"/anaya/_next/static/chunks/43c63395ae95bfa1.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
 4:{}
 5:{}
 8:null

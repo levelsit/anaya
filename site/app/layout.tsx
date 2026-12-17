@@ -112,11 +112,11 @@ export const metadata: Metadata = {
   },
 
   icons: {
-    icon: "/favicon.ico",
-    apple: "/favicon.ico",
+    icon: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/favicon.ico`,
+    apple: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/favicon.ico`,
   },
 
-  manifest: "/site.webmanifest",
+  manifest: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/site.webmanifest`,
 
   verification: {
     // Add verification codes if needed.

@@ -1,5 +1,6 @@
 "use client";
 
+import { withBase } from "@/lib/utils";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -262,10 +263,7 @@ export default function Navbar() {
                     key={
                       child.label
                     }
-                    href={
-                      child.href ||
-                      "#"
-                    }
+                    href={withBase(child.href) || "#"}
                     className={`block py-3 text-sm hover:text-[#5F7552] transition-colors ${
                       isActive(
                         child.href
@@ -447,10 +445,7 @@ export default function Navbar() {
                         key={
                           child.label
                         }
-                        href={
-                          child.href ||
-                          "#"
-                        }
+                        href={withBase(child.href) || "#"}
                         className={`block px-5 py-3 text-sm hover:bg-[#F5F5F5] hover:text-[#5F7552] transition-colors whitespace-nowrap ${
                           isActive(
                             child.href
@@ -476,9 +471,7 @@ export default function Navbar() {
     return (
       <a
         key={item.label}
-        href={
-          item.href || "#"
-        }
+        href={withBase(item.href) || "#"}
         className={`text-sm px-4 hover:text-brand-light-purple transition-colors ${
           isActive(
             item.href

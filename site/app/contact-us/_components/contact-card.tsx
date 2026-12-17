@@ -1,3 +1,4 @@
+import { withBase } from "@/lib/utils";
 import { LucideIcon } from "lucide-react";
 
 interface ContactCardProps {
@@ -19,7 +20,7 @@ export default function ContactCard({ icon: Icon, title, contactInfo, href }: Co
                 {title}
             </h3>
             <a 
-                href={href} 
+                href={withBase(href)} 
                 className="text-sm md:text-base text-gray-600 font-poppins hover:text-brand-light-purple transition-colors"
             >
                 {contactInfo}

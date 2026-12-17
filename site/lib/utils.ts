@@ -40,3 +40,8 @@ export function getServerFileUrl(path: string) {
 
   return `${baseUrl}/storage/${path}`;
 }
+/** Prefix an internal path with the site's base path (e.g. /anaya on GitHub Pages) for plain <a> links. */
+export const withBase = (href?: string) =>
+  href && href.startsWith("/") && !href.startsWith("//")
+    ? `${process.env.NEXT_PUBLIC_BASE_PATH || ""}${href}`
+    : href;
